@@ -27,7 +27,7 @@ I work on both sides: I build features, and I build the systems that test them.
 | Project | What it shows |
 |---|---|
 | [**llm-judge-eval-demo**](https://github.com/duraivel-qa-ai/llm-judge-eval-demo) | Rubric-based LLM-as-a-Judge harness with an offline judge and an Amazon Bedrock judge, pytest suite and CI |
-| [**portfolio**](https://github.com/duraivel-qa-ai/portfolio) | React + TypeScript + Vite site with an interactive judge demo, tested by 30 Playwright tests on GitHub Actions |
+| [**portfolio**](https://github.com/duraivel-qa-ai/portfolio) | React + TypeScript + Vite site with an interactive judge demo, tested by 30+ Playwright tests on GitHub Actions |
 
 ### Toolbox
 
