@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Duraivel 👋</h1>
-<h3 align="center">QA Automation Engineer · I test AI products end to end, from the React UI to the LLM's answer</h3>
+<h3 align="center">SDET · I build and test AI products end to end, from the React UI to the LLM's answer</h3>
 
 <p align="center">
   <a href="https://duraivel-qa-ai.vercel.app"><img src="https://img.shields.io/badge/Portfolio-duraivel--qa--ai-2DD4BF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
@@ -10,6 +10,9 @@
 ---
 
 ### What I do
+
+I work on both sides: I build features, and I build the systems that test them.
+
 
 - 🧪 **AI Quality:** LLM-as-a-Judge evaluation on AWS Bedrock (groundedness, hallucination, relevance, safety) for generative and agentic AI systems with MCP tools
 - ⚙️ **Test Automation:** Python API automation, Playwright end-to-end tests, Locust/K6 load tests, wired into Azure DevOps and GitHub checks
@@ -48,4 +51,4 @@
 
 - 🔭 Quality engineering for AI and web products at ZEB, Chennai
 - 🎓 Pursuing an MBA in AI & Data Science at SRM University
-- 💼 Open to **QA Automation · SDET · AI Quality Engineering** roles
+- 💼 Open to **SDET · AI Quality Engineering · React developer** roles
